@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Artisan Weld</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">ARTISAN <span>WELD</span></a>
+            </div>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="products.html">Shop Collection</a>
+                <a href="about.html">Our Story</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+
+            <div class="nav-icons">
+                <div class="mobile-toggle" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <div class="page-header" style="background-color: #1A1A1A; padding: 4rem 2rem; text-align: center;">
+        <h1 style="font-size: 3rem; margin-bottom: 1rem; color:white;">Let's Build Something</h1>
+        <p style="max-width: 600px; margin: 0 auto; color: #666;">
+            Have a custom project in mind? We'd love to hear from you.
+        </p>
+    </div>
+
+    <!-- Main Content -->
+    <main class="container">
+
+        <div
+            style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 4rem; max-width: 1000px; margin: 0 auto;">
+
+            <!-- Contact Info -->
+            <!-- Contact Info -->
+            <div class="contact-info-list">
+                <h2 style="font-size: 2rem; margin-bottom: 1rem;">Get In Touch</h2>
+
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div class="contact-details">
+                        <h4>Workshop</h4>
+                        <p>123 Industrial Ave, Suite 4<br>Steel City, PA 15201</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                    <div class="contact-details">
+                        <h4>Email</h4>
+                        <p><a href="mailto:hello@artisanweld.com">hello@artisanweld.com</a></p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                    <div class="contact-details">
+                        <h4>Phone</h4>
+                        <p>(555) 123-4567</p>
+                    </div>
+                </div>
+
+                <div class="hours-block">
+                    <h4 style="margin-bottom: 0.5rem; color: var(--bg-dark);">Hours</h4>
+                    <p style="color: var(--text-muted);">Mon - Fri: 9am - 6pm<br>Sat: By Appointment<br>Sun: Closed</p>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form-wrapper">
+                <form id="contactForm" novalidate>
+                    <div class="form-group">
+                        <label for="name" class="form-label">Full Name *</label>
+                        <input type="text" id="name" name="name" class="form-input" placeholder="John Doe" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email Address *</label>
+                        <input type="email" id="email" name="email" class="form-input" placeholder="john@example.com"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="details" class="form-label">Project Details</label>
+                        <textarea id="details" name="details" class="form-textarea"
+                            placeholder="Tell us about your project..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+
+                    <div id="formError" style="color: red; margin-top: 1rem; font-size: 0.9rem; display: none;"></div>
+                    <div id="success-message" style="color: green; margin-top: 1rem; font-size: 0.9rem; display: none;">
+                        Message sent successfully! We'll get back to you soon.
+                    </div>
+                </form>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Artisan Weld</h4>
+                <p style="color: rgba(255,255,255,0.7); font-size: 0.9rem;">
+                    Hand-crafted industrial furniture for the modern era. Designed to last a lifetime.
+                </p>
+            </div>
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="products.html">All Products</a></li>
+                    <li><a href="products.html">Tables</a></li>
+                    <li><a href="products.html">Seating</a></li>
+                    <li><a href="products.html">Lighting</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">Our Story</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Connect</h4>
+                <ul>
+                    <li><a href="#"><i class="fab fa-instagram"></i> Instagram</a></li>
+                    <li><a href="#"><i class="fab fa-pinterest"></i> Pinterest</a></li>
+                    <li><a href="mailto:hello@artisanweld.com">hello@artisanweld.com</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Artisan Weld. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
